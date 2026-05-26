@@ -1,0 +1,84 @@
+{
+  "skill_name": "school-graduation-ppt",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "안녕하세요! 졸업작품 발표가 다음 주인데 PPT를 만들어야 해요. 계획서 PDF랑 깃허브 링크 드릴게요. PDF는 '졸업작품_계획서.pdf' 이고, 깃허브는 https://github.com/example/capstone-project 입니다. 교수님들 앞에서 발표할 자료인데 깔끔하게 만들어주세요!",
+      "expected_output": "Figma에 1920x1080 프레임으로 표지 + 목차 + 최대 15장 콘텐츠 슬라이드 생성. 각 슬라이드에 페이지 번호, #1E3A5F 네이비 디자인 시스템 적용, [Slide NN] 형식 프레임 이름 사용.",
+      "files": ["졸업작품_계획서.pdf"],
+      "assertions": [
+        {
+          "text": "Figma 프레임이 1920×1080px 크기로 생성되었는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "프레임 이름이 [Slide 01] 표지, [Slide 02] 목차 형식을 따르는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "표지를 제외한 모든 슬라이드에 페이지 번호가 우측 하단에 표시되는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "콘텐츠 슬라이드(표지·목차 제외) 수가 15장 이내인가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "메인 컬러 #1E3A5F가 제목 및 상단 스트라이프에 일관되게 적용되었는가",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "캡스톤 디자인 프로젝트 발표자료 만들어주세요. AI 기반 실시간 교통 혼잡도 예측 시스템 프로젝트예요. 첨부한 PDF에 전체 계획이 있고, 코드는 https://github.com/example/traffic-prediction 에 있어요. 발표는 컴퓨터공학과 졸업 심사용이라 교수님들이 보실 거예요. 전문적이고 깔끔하게 부탁드려요.",
+      "expected_output": "ML 프로젝트 변형 구조 적용 (데이터셋, 모델 설계 슬라이드 포함). Figma 프레임 17장 이내, 학술적 디자인 적용.",
+      "files": ["capstone_proposal.pdf"],
+      "assertions": [
+        {
+          "text": "ML 프로젝트에 맞게 데이터셋 소개 또는 모델 설계 슬라이드가 포함되었는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "GitHub README에서 기술 스택 정보를 추출하여 기술 스택 슬라이드에 반영했는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "목차(TOC) 슬라이드에 모든 섹션이 슬라이드 번호와 함께 나열되었는가",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "졸업논문 발표 ppt 좀 만들어주세요. 블록체인 기반 의료 데이터 공유 시스템 연구인데요, 계획서.pdf 파일 드릴게요. github.com/example/blockchain-medical 이게 저희 리포지토리예요. 발표 시간이 15분이라 슬라이드를 너무 많이 만들면 안 될 것 같아요.",
+      "expected_output": "15분 발표에 맞는 분량(10~15 콘텐츠 슬라이드), 블록체인 시스템 아키텍처 슬라이드 포함, 표지에 날짜·학과·팀원 정보 포함.",
+      "files": ["계획서.pdf"],
+      "assertions": [
+        {
+          "text": "총 콘텐츠 슬라이드 수가 10–15장 범위 내인가 (15분 발표에 적합)",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "시스템 설계/아키텍처 슬라이드가 포함되었는가",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "표지 슬라이드에 팀원, 학과, 날짜 정보가 포함되었는가",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    }
+  ]
+}
