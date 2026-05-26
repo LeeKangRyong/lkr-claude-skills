@@ -16,17 +16,7 @@ Claude Code 커스텀 스킬 모음입니다.
 
 이 스킬은 Figma에 슬라이드를 직접 생성합니다. Figma MCP가 연결되지 않으면 동작하지 않습니다.
 
-[figma.com](https://www.figma.com) 계정을 준비한 후, 아래 두 방법 중 하나로 설정하세요.
-
-#### oh-my-claudecode 사용
-
-```
-/oh-my-claudecode:mcp-setup
-```
-
-명령 실행 후 안내에 따라 Figma 계정으로 로그인합니다.
-
-#### OMC 없이 직접 설정
+[figma.com](https://www.figma.com) 계정을 준비해주세요.
 
 터미널에서 실행:
 
